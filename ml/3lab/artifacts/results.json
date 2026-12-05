@@ -1,0 +1,637 @@
+{
+  "dataset": {
+    "n_rows_raw": 70000,
+    "n_duplicates": 15000,
+    "n_rows_after_duplicates": 55000,
+    "n_target_missing": 550,
+    "n_rows": 54450,
+    "missing_raw": {
+      "longevity_hours": 0,
+      "sillage_score": 0,
+      "top_note_count": 0,
+      "price_usd": 728,
+      "concentration_percent": 0,
+      "fragrance_family": 0,
+      "brand_tier": 3503,
+      "gender_target": 0,
+      "contains_alcohol": 1749,
+      "limited_edition": 0,
+      "perfume_category": 0
+    },
+    "missing_after_duplicates": {
+      "longevity_hours": 0,
+      "sillage_score": 0,
+      "top_note_count": 0,
+      "price_usd": 550,
+      "concentration_percent": 0,
+      "fragrance_family": 0,
+      "brand_tier": 2750,
+      "gender_target": 0,
+      "contains_alcohol": 1375,
+      "limited_edition": 0,
+      "perfume_category": 0
+    },
+    "n_features": 9,
+    "n_features_encoded": 19,
+    "target_stats": {
+      "count": 54450.0,
+      "mean": 98.68481891643711,
+      "std": 69.48785046787566,
+      "min": 10.0,
+      "25%": 42.8225,
+      "50%": 89.76,
+      "75%": 141.7975,
+      "max": 428.13
+    },
+    "category_counts": {
+      "Eau de Toilette": 21803,
+      "Eau de Parfum": 19056,
+      "Eau de Cologne": 8172,
+      "Perfume Extract": 5419
+    }
+  },
+  "correlations": {
+    "concentration_percent": 0.5880964137048128,
+    "longevity_hours": 0.4797098648353736,
+    "sillage_score": 0.3968100869550066,
+    "contains_alcohol": -0.0006548859195656094,
+    "limited_edition": -0.005824026885240773,
+    "top_note_count": -0.2954919881989745
+  },
+  "group_means": {
+    "perfume_category": {
+      "Eau de Cologne": 45.767661527165934,
+      "Eau de Parfum": 120.37584802686818,
+      "Eau de Toilette": 69.57374994266844,
+      "Perfume Extract": 219.335011994833
+    },
+    "brand_tier": {
+      "Designer": 99.02925521900438,
+      "Drugstore": 98.92181692201093,
+      "Luxury": 98.08441207780896,
+      "Niche": 98.58451416416901
+    },
+    "fragrance_family": {
+      "Citrus": 99.12723747383971,
+      "Floral": 98.45513561788833,
+      "Fresh": 99.57921302285469,
+      "Oriental": 99.06599979883323,
+      "Woody": 97.66689402151255
+    },
+    "gender_target": {
+      "Men": 98.35056128656827,
+      "Unisex": 98.57407803708146,
+      "Women": 98.98915850400712
+    }
+  },
+  "split": {
+    "n_train": 43560,
+    "n_test": 10890,
+    "test_size": 0.2,
+    "random_state": 42
+  },
+  "alpha_curves": {
+    "Ridge": [
+      {
+        "alpha": 0.01,
+        "rmse_mean": 54.68228097700381,
+        "rmse_std": 0.3635201901787329
+      },
+      {
+        "alpha": 0.018329807108324356,
+        "rmse_mean": 54.682280943761036,
+        "rmse_std": 0.3635201252311579
+      },
+      {
+        "alpha": 0.03359818286283781,
+        "rmse_mean": 54.682280882831996,
+        "rmse_std": 0.363520006183824
+      },
+      {
+        "alpha": 0.06158482110660264,
+        "rmse_mean": 54.68228077116479,
+        "rmse_std": 0.36351978797339907
+      },
+      {
+        "alpha": 0.11288378916846889,
+        "rmse_mean": 54.682280566529904,
+        "rmse_std": 0.3635193880014057
+      },
+      {
+        "alpha": 0.20691380811147891,
+        "rmse_mean": 54.68228019160252,
+        "rmse_std": 0.36351865487224805
+      },
+      {
+        "alpha": 0.37926901907322497,
+        "rmse_mean": 54.68227950492027,
+        "rmse_std": 0.3635173111002656
+      },
+      {
+        "alpha": 0.6951927961775606,
+        "rmse_mean": 54.68227824810069,
+        "rmse_std": 0.3635148481252679
+      },
+      {
+        "alpha": 1.2742749857031335,
+        "rmse_mean": 54.68227595060844,
+        "rmse_std": 0.36351033398705507
+      },
+      {
+        "alpha": 2.3357214690901213,
+        "rmse_mean": 54.68227176028642,
+        "rmse_std": 0.3635020611631455
+      },
+      {
+        "alpha": 4.281332398719392,
+        "rmse_mean": 54.682264149805086,
+        "rmse_std": 0.363486902297029
+      },
+      {
+        "alpha": 7.847599703514606,
+        "rmse_mean": 54.68225043584508,
+        "rmse_std": 0.36345913342799685
+      },
+      {
+        "alpha": 14.38449888287663,
+        "rmse_mean": 54.682226089283084,
+        "rmse_std": 0.3634082911073719
+      },
+      {
+        "alpha": 26.366508987303583,
+        "rmse_mean": 54.68218410904962,
+        "rmse_std": 0.3633152926136142
+      },
+      {
+        "alpha": 48.32930238571752,
+        "rmse_mean": 54.682115987678905,
+        "rmse_std": 0.3631454897354727
+      },
+      {
+        "alpha": 88.58667904100822,
+        "rmse_mean": 54.682020396306086,
+        "rmse_std": 0.362836512819242
+      },
+      {
+        "alpha": 162.3776739188721,
+        "rmse_mean": 54.681941273159474,
+        "rmse_std": 0.3622780262709545
+      },
+      {
+        "alpha": 297.63514416313194,
+        "rmse_mean": 54.68210627332004,
+        "rmse_std": 0.361281841525627
+      },
+      {
+        "alpha": 545.5594781168514,
+        "rmse_mean": 54.68338108375034,
+        "rmse_std": 0.35955187129950544
+      },
+      {
+        "alpha": 1000.0,
+        "rmse_mean": 54.68863405840139,
+        "rmse_std": 0.3567050044226683
+      }
+    ],
+    "Lasso": [
+      {
+        "alpha": 0.001,
+        "rmse_mean": 54.682175162561954,
+        "rmse_std": 0.36355839853777394
+      },
+      {
+        "alpha": 0.001623776739188721,
+        "rmse_mean": 54.68210959460256,
+        "rmse_std": 0.3635823079072582
+      },
+      {
+        "alpha": 0.0026366508987303583,
+        "rmse_mean": 54.68200462549166,
+        "rmse_std": 0.3636208309288964
+      },
+      {
+        "alpha": 0.004281332398719396,
+        "rmse_mean": 54.68183627118498,
+        "rmse_std": 0.3636832260094123
+      },
+      {
+        "alpha": 0.0069519279617756054,
+        "rmse_mean": 54.681568236256574,
+        "rmse_std": 0.3637853170575369
+      },
+      {
+        "alpha": 0.011288378916846888,
+        "rmse_mean": 54.68115691591348,
+        "rmse_std": 0.3639518559484783
+      },
+      {
+        "alpha": 0.018329807108324356,
+        "rmse_mean": 54.68046760522728,
+        "rmse_std": 0.36411968893439967
+      },
+      {
+        "alpha": 0.029763514416313176,
+        "rmse_mean": 54.67937296891669,
+        "rmse_std": 0.3642640783285623
+      },
+      {
+        "alpha": 0.04832930238571752,
+        "rmse_mean": 54.67790938209368,
+        "rmse_std": 0.3646119433754139
+      },
+      {
+        "alpha": 0.07847599703514611,
+        "rmse_mean": 54.67604478388113,
+        "rmse_std": 0.36529360921271137
+      },
+      {
+        "alpha": 0.12742749857031335,
+        "rmse_mean": 54.67404928126464,
+        "rmse_std": 0.36629714473457214
+      },
+      {
+        "alpha": 0.20691380811147903,
+        "rmse_mean": 54.67365306019277,
+        "rmse_std": 0.3684624754150571
+      },
+      {
+        "alpha": 0.3359818286283781,
+        "rmse_mean": 54.67476476608281,
+        "rmse_std": 0.3705720987343658
+      },
+      {
+        "alpha": 0.5455594781168515,
+        "rmse_mean": 54.67740368672721,
+        "rmse_std": 0.37325358616121956
+      },
+      {
+        "alpha": 0.8858667904100823,
+        "rmse_mean": 54.685589490438616,
+        "rmse_std": 0.37723559429458375
+      },
+      {
+        "alpha": 1.438449888287663,
+        "rmse_mean": 54.70716395263642,
+        "rmse_std": 0.3837484227805476
+      },
+      {
+        "alpha": 2.3357214690901213,
+        "rmse_mean": 54.764003016159755,
+        "rmse_std": 0.3944434791088306
+      },
+      {
+        "alpha": 3.792690190732246,
+        "rmse_mean": 54.91357836061175,
+        "rmse_std": 0.41210645272157764
+      },
+      {
+        "alpha": 6.158482110660261,
+        "rmse_mean": 55.30600496806392,
+        "rmse_std": 0.4414793920998657
+      },
+      {
+        "alpha": 10.0,
+        "rmse_mean": 56.16419999142861,
+        "rmse_std": 0.4655203492728775
+      }
+    ]
+  },
+  "lasso_nonzero": 6,
+  "lasso_total_features": 19,
+  "models": [
+    {
+      "name": "LinearRegression",
+      "best_params": {},
+      "cv_mae_mean": 44.03581949009364,
+      "cv_mae_std": 0.15109036222413666,
+      "cv_rmse_mean": 54.68228101691427,
+      "cv_rmse_std": 0.3635202681489975,
+      "cv_r2_mean": 0.3810775812724297,
+      "cv_r2_std": 0.005629851248649412,
+      "train_mae": 44.01044037033805,
+      "train_rmse": 54.64960891995461,
+      "train_r2": 0.3819367585368242,
+      "test_mae": 44.111711422540374,
+      "test_mse": 2969.9485534577225,
+      "test_rmse": 54.49723436522006,
+      "test_r2": 0.3829586904510365,
+      "test_mape": 1.2541917311531439,
+      "fit_time": 0.22574663162231445
+    },
+    {
+      "name": "Ridge",
+      "best_params": {
+        "alpha": 162.3776739188721
+      },
+      "cv_mae_mean": 44.04061618396849,
+      "cv_mae_std": 0.15136815511269844,
+      "cv_rmse_mean": 54.681941273159474,
+      "cv_rmse_std": 0.3622780262709545,
+      "cv_r2_mean": 0.3810854395420908,
+      "cv_r2_std": 0.005591000245178897,
+      "train_mae": 44.013911561481855,
+      "train_rmse": 54.649735761090064,
+      "train_r2": 0.3819338894976544,
+      "test_mae": 44.11565790255484,
+      "test_mse": 2969.916458996823,
+      "test_rmse": 54.49693990488662,
+      "test_r2": 0.3829653584480829,
+      "test_mape": 1.2550345834960996,
+      "fit_time": 3.2778759002685547
+    },
+    {
+      "name": "Lasso",
+      "best_params": {
+        "alpha": 0.20691380811147903
+      },
+      "cv_mae_mean": 44.04120292980402,
+      "cv_mae_std": 0.15335824328197628,
+      "cv_rmse_mean": 54.67365306019277,
+      "cv_rmse_std": 0.3684624754150571,
+      "cv_r2_mean": 0.38127167412605917,
+      "cv_r2_std": 0.00583811946081001,
+      "train_mae": 44.02790482547706,
+      "train_rmse": 54.65798992408875,
+      "train_r2": 0.38174717299785765,
+      "test_mae": 44.1153481896552,
+      "test_mse": 2968.290350348309,
+      "test_rmse": 54.48201859649024,
+      "test_r2": 0.3833032014079484,
+      "test_mape": 1.256825016696632,
+      "fit_time": 3.4194772243499756
+    },
+    {
+      "name": "RandomForest",
+      "best_params": {
+        "max_depth": 12,
+        "max_features": "sqrt",
+        "min_samples_leaf": 4
+      },
+      "cv_mae_mean": 43.414199956151116,
+      "cv_mae_std": 0.2327398172144183,
+      "cv_rmse_mean": 53.518589808241614,
+      "cv_rmse_std": 0.4192737460945489,
+      "cv_r2_mean": 0.4071654520154782,
+      "cv_r2_std": 0.0033169677853428447,
+      "train_mae": 39.630987297290275,
+      "train_rmse": 48.76836505434105,
+      "train_r2": 0.5078072742493718,
+      "test_mae": 43.39588244843851,
+      "test_mse": 2833.618355430676,
+      "test_rmse": 53.23174199132202,
+      "test_r2": 0.4112828726405702,
+      "test_mape": 1.289923238810823,
+      "fit_time": 99.20216631889343
+    },
+    {
+      "name": "XGBoost",
+      "best_params": {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.05,
+        "max_depth": 4,
+        "n_estimators": 300,
+        "subsample": 0.8
+      },
+      "cv_mae_mean": 43.23760807688899,
+      "cv_mae_std": 0.2819494887113379,
+      "cv_rmse_mean": 53.441395402672555,
+      "cv_rmse_std": 0.46844569860342233,
+      "cv_r2_mean": 0.4088814256853979,
+      "cv_r2_std": 0.0036783242706150215,
+      "train_mae": 42.172587056593464,
+      "train_rmse": 52.0547484489073,
+      "train_r2": 0.4392368035618728,
+      "test_mae": 43.275468646186994,
+      "test_mse": 2828.6108054863685,
+      "test_rmse": 53.18468581731369,
+      "test_r2": 0.41232324930691666,
+      "test_mape": 1.2648039663080766,
+      "fit_time": 84.48289728164673
+    }
+  ],
+  "best_model": "XGBoost",
+  "best_params": {
+    "LinearRegression": {},
+    "Ridge": {
+      "alpha": 162.3776739188721
+    },
+    "Lasso": {
+      "alpha": 0.20691380811147903
+    },
+    "RandomForest": {
+      "max_depth": 12,
+      "max_features": "sqrt",
+      "min_samples_leaf": 4
+    },
+    "XGBoost": {
+      "colsample_bytree": 1.0,
+      "learning_rate": 0.05,
+      "max_depth": 4,
+      "n_estimators": 300,
+      "subsample": 0.8
+    }
+  },
+  "residuals": {
+    "mean": -0.43525511275922824,
+    "std": 53.18290475776202,
+    "mae": 43.275468646186994
+  },
+  "feature_importance": {
+    "RandomForest": [
+      {
+        "feature": "concentration_percent",
+        "importance": 0.4726906700612354
+      },
+      {
+        "feature": "longevity_hours",
+        "importance": 0.2558805721786776
+      },
+      {
+        "feature": "sillage_score",
+        "importance": 0.1529849054692605
+      },
+      {
+        "feature": "top_note_count",
+        "importance": 0.06740337341900879
+      },
+      {
+        "feature": "fragrance_family",
+        "importance": 0.015887572858483145
+      },
+      {
+        "feature": "brand_tier",
+        "importance": 0.015746467350965843
+      },
+      {
+        "feature": "gender_target",
+        "importance": 0.011722204905340464
+      },
+      {
+        "feature": "contains_alcohol",
+        "importance": 0.004152257326990659
+      },
+      {
+        "feature": "limited_edition",
+        "importance": 0.0035319764300377017
+      }
+    ],
+    "XGBoost": [
+      {
+        "feature": "concentration_percent",
+        "importance": 0.6269597411155701
+      },
+      {
+        "feature": "longevity_hours",
+        "importance": 0.08159404247999191
+      },
+      {
+        "feature": "brand_tier",
+        "importance": 0.0726580685004592
+      },
+      {
+        "feature": "fragrance_family",
+        "importance": 0.07166254613548517
+      },
+      {
+        "feature": "gender_target",
+        "importance": 0.045612940564751625
+      },
+      {
+        "feature": "sillage_score",
+        "importance": 0.0403786301612854
+      },
+      {
+        "feature": "top_note_count",
+        "importance": 0.03609876334667206
+      },
+      {
+        "feature": "limited_edition",
+        "importance": 0.01299704797565937
+      },
+      {
+        "feature": "contains_alcohol",
+        "importance": 0.012038174085319042
+      }
+    ]
+  },
+  "coefficients": {
+    "LinearRegression": [
+      {
+        "feature": "concentration_percent",
+        "coef": 28.552439705832732
+      },
+      {
+        "feature": "longevity_hours",
+        "coef": 12.309754755134978
+      },
+      {
+        "feature": "sillage_score",
+        "coef": 6.454742471866455
+      },
+      {
+        "feature": "top_note_count",
+        "coef": -4.3500442357100235
+      },
+      {
+        "feature": "fragrance_family = Woody",
+        "coef": -1.378880301914832
+      },
+      {
+        "feature": "brand_tier = Unknown",
+        "coef": -1.3022396665802924
+      },
+      {
+        "feature": "brand_tier = Designer",
+        "coef": 0.8420386921950581
+      },
+      {
+        "feature": "fragrance_family = Fresh",
+        "coef": 0.6850353442258517
+      },
+      {
+        "feature": "fragrance_family = Oriental",
+        "coef": 0.6623405263776867
+      },
+      {
+        "feature": "gender_target = Men",
+        "coef": -0.6334874558107543
+      }
+    ],
+    "Lasso": [
+      {
+        "feature": "concentration_percent",
+        "coef": 28.49747790716407
+      },
+      {
+        "feature": "longevity_hours",
+        "coef": 12.226060320330244
+      },
+      {
+        "feature": "sillage_score",
+        "coef": 6.348806840751971
+      },
+      {
+        "feature": "top_note_count",
+        "coef": -4.218205909016917
+      },
+      {
+        "feature": "fragrance_family = Woody",
+        "coef": -0.452397101541329
+      },
+      {
+        "feature": "gender_target = Men",
+        "coef": -0.07441819042510339
+      },
+      {
+        "feature": "fragrance_family = Citrus",
+        "coef": 0.0
+      },
+      {
+        "feature": "fragrance_family = Fresh",
+        "coef": 0.0
+      },
+      {
+        "feature": "fragrance_family = Floral",
+        "coef": -0.0
+      },
+      {
+        "feature": "brand_tier = Designer",
+        "coef": 0.0
+      }
+    ]
+  },
+  "category_error": [
+    {
+      "perfume_category": "Eau de Cologne",
+      "n": 1636,
+      "mae_mean": 36.29654505470854,
+      "mae_median": 37.05284049987793
+    },
+    {
+      "perfume_category": "Eau de Parfum",
+      "n": 3784,
+      "mae_mean": 46.89107953993009,
+      "mae_median": 40.44097763061523
+    },
+    {
+      "perfume_category": "Eau de Toilette",
+      "n": 4407,
+      "mae_mean": 40.68131247125517,
+      "mae_median": 38.13935577392578
+    },
+    {
+      "perfume_category": "Perfume Extract",
+      "n": 1063,
+      "mae_mean": 51.90058025169911,
+      "mae_median": 42.664584350585926
+    }
+  ],
+  "model_order": [
+    "LinearRegression",
+    "Ridge",
+    "Lasso",
+    "RandomForest",
+    "XGBoost"
+  ],
+  "predictions_file": "artifacts/predictions.csv"
+}
